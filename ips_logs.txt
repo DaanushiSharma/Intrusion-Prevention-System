@@ -1,0 +1,23 @@
+[Fri Aug  8 08:57:48 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:49 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:50 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:51 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:52 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:53 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:54 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:55 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:56 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:56 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:58 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:57:58 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:01 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:01 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:02 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:02 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:05 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:05 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:06 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:07 2025] Blocked MAC: 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:09 2025] ARP Spoof: 10.121.173.113 fake MAC 28:95:29:cb:1a:dd
+[Fri Aug  8 08:58:09 2025] Blocked MAC: 28:95:29:cb:1a:dd
+//i added this line to check
